@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#143D73">
+<title>A Libertadora — Constituição do Brasil · Luiz Philippe de Orleans e Bragança</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Montserrat',sans-serif;background:#F5F3EE;color:#1a1a1a;-webkit-font-smoothing:antialiased}
+:root{
+  --azul:#143D73;--azul2:#0C87F1;--verde:#24D962;
+  --amarelo:#F8C301;--gold:#C9A227;--gold-pale:#FDF6E3;
+}
+
+/* ══ HEADER ══ */
+header{background:linear-gradient(135deg,#081A3D 0%,var(--azul) 60%,#1A4080 100%);position:sticky;top:0;z-index:300;box-shadow:0 4px 24px rgba(0,0,0,.3)}
+.hinner{max-width:1200px;margin:0 auto;padding:0 24px;height:66px;display:flex;align-items:center;gap:14px}
+.hlogo{display:flex;align-items:center;gap:12px}
+.hlogo svg{width:42px;height:42px;flex-shrink:0}
+.htitles h1{font-size:.95rem;font-weight:700;color:#fff;line-height:1.2}
+.htitles p{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amarelo);margin-top:2px}
+.hnav{display:flex;gap:4px;margin-left:auto}
+.hnav a{font-size:.72rem;font-weight:600;color:rgba(255,255,255,.7);text-decoration:none;padding:6px 10px;border-radius:6px;transition:all .15s;white-space:nowrap}
+.hnav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.hnav a.active{background:rgba(255,255,255,.15);color:var(--amarelo)}
+.gold-bar{height:3px;background:linear-gradient(90deg,var(--azul2),var(--verde),var(--amarelo),var(--azul2))}
+
+/* ══ HERO ══ */
+.hero{background:var(--azul);min-height:460px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60"><path d="M0 30h60M30 0v60" stroke="%230C87F1" stroke-width=".4" opacity=".15"/></svg>')}
+.h-orb1{position:absolute;width:500px;height:500px;border-radius:50%;background:var(--azul2);opacity:.1;top:-150px;right:-150px}
+.h-orb2{position:absolute;width:300px;height:300px;border-radius:50%;background:var(--verde);opacity:.08;bottom:-100px;left:-80px}
+.h-orb3{position:absolute;width:180px;height:180px;border-radius:50%;border:2px solid var(--amarelo);opacity:.15;bottom:60px;right:120px}
+.hero-inner{max-width:1200px;margin:0 auto;padding:60px 24px;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero-badge{display:inline-block;background:var(--amarelo);color:var(--azul);font-size:.65rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:5px 16px;border-radius:3px;margin-bottom:18px}
+.hero-titulo{font-size:3.2rem;font-weight:900;color:#fff;line-height:.95;letter-spacing:-.02em;margin-bottom:6px}
+.hero-titulo em{font-style:normal;color:var(--amarelo);display:block}
+.hero-slogan{font-size:1rem;font-weight:300;color:rgba(255,255,255,.55);letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
+.hero-desc{font-family:'Lora',serif;font-size:1rem;color:rgba(255,255,255,.85);line-height:1.75;margin-bottom:28px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-prim{background:var(--amarelo);color:var(--azul);font-size:.82rem;font-weight:900;padding:12px 24px;border-radius:6px;text-decoration:none;letter-spacing:.04em;transition:all .15s;display:inline-block}
+.btn-prim:hover{background:#f0b800;transform:translateY(-1px)}
+.btn-out{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);font-size:.82rem;font-weight:600;padding:12px 24px;border-radius:6px;text-decoration:none;transition:all .15s;display:inline-block}
+.btn-out:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.hsc{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:18px;transition:background .2s}
+.hsc:hover{background:rgba(255,255,255,.13)}
+.hsc-n{font-size:2.2rem;font-weight:900;color:var(--amarelo);line-height:1}
+.hsc-l{font-size:.7rem;font-weight:400;color:rgba(255,255,255,.6);margin-top:4px;line-height:1.3}
+
+/* ══ SEÇÃO WRAPPER ══ */
+.section{padding:72px 24px}
+.si{max-width:1200px;margin:0 auto}
+.eyebrow{font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--azul2);margin-bottom:8px}
+.stitle{font-size:2rem;font-weight:900;color:var(--azul);line-height:1.15;margin-bottom:8px}
+.stitle em{font-style:normal;color:var(--amarelo)}
+.ssub{font-size:.95rem;font-weight:300;color:#555;line-height:1.65;max-width:560px;margin-bottom:36px}
+.sep{width:48px;height:3px;background:linear-gradient(90deg,var(--amarelo),var(--verde));border-radius:2px;margin-bottom:16px}
+
+/* ══ SEÇÕES — GRID + DRAWER ══ */
+.secoes-bg{background:#fff}
+.secoes-grid{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:auto auto;gap:10px}
+
+.sec-card{
+  border-radius:12px;padding:28px 16px;
+  cursor:pointer;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;min-height:130px;
+  transition:transform .2s,box-shadow .2s,filter .15s;
+  position:relative;border:3px solid transparent;
+  user-select:none;
+}
+.sec-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.sec-card.open{border-color:rgba(255,255,255,.55);box-shadow:0 0 0 3px rgba(255,255,255,.25) inset}
+.sec-card.wide{grid-column:span 2}
+.sc-num{font-family:'Lora',serif;font-size:3rem;font-weight:400;color:rgba(255,255,255,.9);line-height:1;margin-bottom:6px}
+.sc-label{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.92);line-height:1.35}
+.sc-preambulo{font-size:.85rem;font-weight:700;color:rgba(255,255,255,.95);letter-spacing:.06em;text-transform:uppercase}
+.sc-chevron{font-size:.75rem;color:rgba(255,255,255,.6);margin-top:8px;transition:transform .3s}
+.sec-card.open .sc-chevron{transform:rotate(180deg)}
+
+/* Cores */
+.sc-0{background:#B8980D}.sc-1{background:#28B5C8}.sc-2{background:#6B8C6B}
+.sc-3{background:#A06080}.sc-4{background:#3A7068}.sc-5{background:#7A6040}
+.sc-6{background:#A04830}.sc-7{background:#CC8840}.sc-8{background:#5A5A90}
+.sc-9{background:#507050}.sc-10{background:#4A3060}
+
+/* DRAWER */
+.sec-drawer{
+  display:none;grid-column:1 / -1;
+  background:#fff;border-radius:14px;
+  border:2px solid var(--azul2);
+  box-shadow:0 8px 32px rgba(20,61,115,.12);
+  overflow:hidden;
+  animation:slideDown .25s ease;
+}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.sec-drawer.active{display:block}
+.drawer-inner{padding:28px 32px}
+.drawer-header{display:flex;align-items:center;gap:14px;margin-bottom:20px;padding-bottom:16px;border-bottom:2px solid #f0ede6}
+.drawer-badge{font-size:.65rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:4px;color:#fff;white-space:nowrap}
+.drawer-title{font-size:1.15rem;font-weight:900;color:var(--azul)}
+.drawer-body{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.drawer-text{font-family:'Lora',serif;font-size:.93rem;color:#333;line-height:1.82}
+.drawer-text p{margin-bottom:10px}
+.drawer-text strong{color:var(--azul);font-weight:600}
+.drawer-highlights{}
+.dh-label{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul2);margin-bottom:10px}
+.dh-item{display:flex;gap:10px;padding:9px 12px;background:#f8f7f2;border-radius:8px;margin-bottom:7px;align-items:flex-start}
+.dh-dot{width:8px;height:8px;border-radius:50%;background:var(--amarelo);flex-shrink:0;margin-top:5px}
+.dh-text{font-size:.82rem;color:#444;line-height:1.55}
+.dh-text strong{color:var(--azul);font-weight:700}
+.drawer-footer{margin-top:20px;padding-top:16px;border-top:1px solid #f0ede6;display:flex;justify-content:flex-end}
+.drawer-close{background:none;border:1.5px solid #ccc;color:#666;font-size:.78rem;font-weight:700;padding:7px 16px;border-radius:6px;cursor:pointer;transition:all .15s;font-family:inherit}
+.drawer-close:hover{border-color:var(--azul);color:var(--azul)}
+
+/* ══ ENTENDA ══ */
+.entenda-bg{background:var(--azul)}
+.entenda-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.ent-eyebrow{font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amarelo);margin-bottom:8px}
+.ent-title{font-size:2rem;font-weight:900;color:#fff;line-height:1.15;margin-bottom:8px}
+.ent-title em{font-style:normal;color:var(--amarelo)}
+.ent-sub{font-size:.92rem;font-weight:300;color:rgba(255,255,255,.72);line-height:1.65;margin-bottom:20px}
+.ent-quote{font-family:'Lora',serif;font-size:1rem;font-style:italic;color:rgba(255,255,255,.88);line-height:1.8;border-left:3px solid var(--amarelo);padding-left:20px;margin-bottom:20px}
+.ent-quote cite{display:block;font-style:normal;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amarelo);margin-top:10px}
+.ent-body{font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.8;margin-bottom:20px}
+.ent-body strong{color:#fff;font-weight:700}
+.ent-cta-box{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:20px 22px}
+.ent-cta-label{font-size:.65rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarelo);margin-bottom:6px}
+.ent-cta-desc{font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.6;margin-bottom:14px}
+.btn-assistir{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--amarelo);color:var(--azul);
+  font-size:.82rem;font-weight:900;padding:11px 22px;
+  border-radius:6px;text-decoration:none;letter-spacing:.04em;
+  transition:all .15s;
+}
+.btn-assistir:hover{background:#f0b800;transform:translateY(-1px)}
+.ent-pillars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+.ent-pillar{background:rgba(255,255,255,.07);border-radius:10px;padding:14px 16px;border-left:3px solid var(--amarelo)}
+.ep-n{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amarelo);margin-bottom:4px}
+.ep-t{font-size:.88rem;font-weight:700;color:#fff;line-height:1.3}
+.ep-d{font-size:.78rem;font-weight:300;color:rgba(255,255,255,.7);line-height:1.5;margin-top:4px}
+
+/* ══ HISTÓRIA ══ */
+.historia-bg{background:#F5F3EE}
+.historia-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-bottom:20px}
+.hist-card{background:#fff;border-radius:12px;padding:16px 12px;text-align:center;border:1.5px solid #e0ddd4;cursor:pointer;text-decoration:none;transition:all .2s;display:block}
+.hist-card:hover{border-color:var(--amarelo);box-shadow:0 6px 20px rgba(0,0,0,.1);transform:translateY(-3px)}
+.hist-year{font-size:1.2rem;font-weight:900;color:var(--azul);margin-bottom:10px}
+.hist-book{width:52px;height:68px;margin:0 auto 10px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:700;text-transform:uppercase;color:#fff;letter-spacing:.04em;line-height:1.3;text-align:center;padding:4px}
+.hist-label{font-size:.65rem;font-weight:600;color:#666;line-height:1.35}
+.hist-badge{display:inline-block;font-size:.6rem;font-weight:700;padding:2px 8px;border-radius:10px;margin-top:6px}
+.hb-1824{background:#2D5016}.hb-1891{background:#1A3A0A}.hb-1934{background:#3A3A3A}
+.hb-1937{background:#1a1a1a}.hb-1946{background:#2A4A2A}.hb-1967{background:#2A3A2A}.hb-1988{background:#1B5E20}
+.timeline-bar{position:relative;padding:16px 0}
+.timeline-bar::before{content:'';position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,#2D5016,#1A3A0A,#3A3A3A,#7B0000,#2A4A2A,#5A3A00,var(--azul2),var(--amarelo));transform:translateY(-50%);border-radius:1px}
+.tl-labels{display:flex;justify-content:space-between;position:relative;z-index:1}
+.tl-lbl{font-size:.62rem;font-weight:700;color:#999;background:#F5F3EE;padding:0 4px}
+.tl-lbl.now{color:var(--azul);font-weight:900}
+
+/* ══ AUTORES ══ */
+.autores-bg{background:#fff}
+.autores-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.autor-card{background:#fff;border:1.5px solid #e8e5dc;border-radius:14px;padding:20px;display:flex;gap:16px;transition:all .2s}
+.autor-card:hover{border-color:var(--amarelo);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.autor-av{width:64px;height:64px;border-radius:50%;background:#f0f0f0;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0;border:2px solid #e0ddd4}
+.autor-role{font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul2);margin-bottom:3px}
+.autor-nome{font-size:.93rem;font-weight:700;color:var(--azul);margin-bottom:4px}
+.autor-area{display:inline-block;font-size:.6rem;font-weight:700;background:var(--gold-pale);color:var(--gold);border:1px solid #d4c99a;border-radius:10px;padding:2px 10px;margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.autor-desc{font-size:.8rem;color:#555;line-height:1.55}
+
+/* ══ ATIVISMO ══ */
+.ativismo-bg{background:linear-gradient(135deg,#081A3D,var(--azul))}
+.ativ-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.ativ-eyebrow{font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amarelo);margin-bottom:8px}
+.ativ-title{font-size:1.8rem;font-weight:900;color:#fff;margin-bottom:12px;line-height:1.15}
+.ativ-title em{font-style:normal;color:var(--amarelo)}
+.ativ-text{font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.8;margin-bottom:14px}
+.ativ-text strong{color:#fff;font-weight:700}
+.ativ-cta{display:inline-flex;align-items:center;gap:8px;background:var(--amarelo);color:var(--azul);font-size:.82rem;font-weight:900;padding:13px 24px;border-radius:6px;text-decoration:none;letter-spacing:.04em;transition:all .15s;margin-top:4px}
+.ativ-cta:hover{background:#f0b800;transform:translateY(-1px)}
+.ativ-steps{display:flex;flex-direction:column;gap:12px}
+.as-step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+.as-n{width:30px;height:30px;border-radius:50%;background:var(--amarelo);color:var(--azul);font-size:.8rem;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.as-t{font-size:.84rem;color:rgba(255,255,255,.85);line-height:1.6}
+.as-t strong{color:#fff;font-weight:700}
+
+/* ══ FOOTER ══ */
+footer{background:#081A3D;color:rgba(255,255,255,.5);padding:28px 24px;text-align:center;font-size:.78rem}
+footer a{color:var(--amarelo);text-decoration:none}
+footer strong{color:rgba(255,255,255,.8)}
+.btt{position:fixed;bottom:24px;right:24px;width:46px;height:46px;border-radius:50%;background:var(--azul);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none;align-items:center;justify-content:center;z-index:200;transition:background .15s}
+.btt:hover{background:var(--azul2)}
+.btt.visible{display:flex}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:28px}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .entenda-grid,.ativ-grid{grid-template-columns:1fr}
+  .secoes-grid{grid-template-columns:repeat(3,1fr)}
+  .historia-grid{grid-template-columns:repeat(4,1fr)}
+  .drawer-body{grid-template-columns:1fr}
+  .hnav{display:none}
+  .hero-titulo{font-size:2.2rem}
+}
+@media(max-width:600px){
+  .secoes-grid{grid-template-columns:1fr 1fr}
+  .historia-grid{grid-template-columns:1fr 1fr}
+  .autores-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .section{padding:48px 16px}
+  .hero-inner{padding:40px 16px}
+  .ent-pillars{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hinner">
+    <div class="hlogo">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="23" fill="#0D2B5E" stroke="#C9A227" stroke-width="1.5"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0C87F1"/><stop offset="100%" stop-color="#24D962"/></linearGradient></defs>
+        <polygon points="10,10 38,24 10,38" fill="url(#lg)" opacity=".9"/>
+        <circle cx="18" cy="24" r="9" fill="none" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+        <ellipse cx="18" cy="24" rx="5" ry="9" fill="none" stroke="#fff" stroke-width="1" opacity=".5"/>
+        <line x1="9" y1="24" x2="27" y2="24" stroke="#fff" stroke-width="1" opacity=".5"/>
+      </svg>
+      <div class="htitles">
+        <h1>A Libertadora · Constituição do Brasil</h1>
+        <p>Luiz Philippe de Orleans e Bragança · Dep. Federal · SP</p>
+      </div>
+    </div>
+    <nav class="hnav">
+      <a href="#secoes">Seções</a>
+      <a href="#entenda">Entenda</a>
+      <a href="#historia">História</a>
+      <a href="#autores">Autores</a>
+      <a href="#ativismo">Ativismo</a>
+      <a href="libertadora.html" target="_blank">📖 Ler Íntegra</a>
+    </nav>
+  </div>
+</header>
+<div class="gold-bar"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="h-orb1"></div><div class="h-orb2"></div><div class="h-orb3"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">Proposta de Nova Constituição</div>
+      <div class="hero-titulo">A<br><em>Libertadora</em></div>
+      <div class="hero-slogan">Brasil soberano. Brasileiro livre.</div>
+      <p class="hero-desc">Uma proposta constitucional nascida do povo para garantir liberdade, soberania e instituições que servem ao cidadão — não ao poder. Coordenada por <strong style="color:#fff">Luiz Philippe de Orleans e Bragança</strong>, Deputado Federal por São Paulo.</p>
+      <div class="hero-btns">
+        <a href="libertadora.html" class="btn-prim">📖 Ler a Íntegra</a>
+        <a href="#secoes" class="btn-out">Explorar as Seções ↓</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hsc"><div class="hsc-n">10</div><div class="hsc-l">Títulos constitucionais</div></div>
+      <div class="hsc"><div class="hsc-n">63+</div><div class="hsc-l">Artigos fundamentais</div></div>
+      <div class="hsc"><div class="hsc-n">5</div><div class="hsc-l">Autores e co-autores</div></div>
+      <div class="hsc"><div class="hsc-n">7</div><div class="hsc-l">Constituições anteriores analisadas</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SEÇÕES ══ -->
+<section class="section secoes-bg" id="secoes">
+  <div class="si">
+    <div class="eyebrow">Navegue pela proposta</div>
+    <div class="sep"></div>
+    <div class="stitle">Seções da <em>Constituição</em></div>
+    <p class="ssub">Clique em cada título para ler o resumo de seus princípios e destaques. A Constituição está organizada em 10 títulos que cobrem todos os aspectos do Estado Brasileiro.</p>
+
+    <div class="secoes-grid" id="secoesGrid">
+
+      <!-- PREÂMBULO -->
+      <div class="sec-card sc-0 wide" onclick="toggleDrawer('d-preambulo',this)">
+        <div class="sc-preambulo">PREÂMBULO</div>
+        <div class="sc-chevron">▼</div>
+      </div>
+
+      <div class="sec-drawer" id="d-preambulo">
+        <div class="drawer-inner">
+          <div class="drawer-header">
+            <span class="drawer-badge" style="background:#B8980D">Preâmbulo</span>
+            <div class="drawer-title">O fundamento filosófico de A Libertadora</div>
+          </div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>O povo brasileiro permite esta Constituição para assegurar uma <strong>nação soberana como expressão eterna de independência, unidade e identidade</strong>; de nossa sabedoria para definir nosso destino e assegurar nossa estabilidade e bem estar; de nossa temperança nas escolhas de nosso desenvolvimento; de nossa persistência em fazer valer a justiça para todos; e de nossa coragem em exercer nossas liberdades para permanecermos livres.</p>
+              <p>O preâmbulo não é apenas introdução — é a declaração de intenção do povo brasileiro. Cada palavra foi escolhida para contrastar com o preâmbulo da Constituição de 1988, que entrega ao Estado o papel que A Libertadora reserva ao cidadão.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Palavras-chave do Preâmbulo</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Soberania:</strong> a nação como expressão eterna de independência e identidade</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Sabedoria:</strong> o povo define seu destino, não o Estado</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Temperança:</strong> escolhas de desenvolvimento feitas com equilíbrio</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Persistência:</strong> a justiça para todos como compromisso permanente</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Coragem:</strong> exercer as liberdades para permanecermos livres</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer">
+            <button class="drawer-close" onclick="closeDrawer('d-preambulo',this.closest('.sec-drawer').previousElementSibling.previousElementSibling)">Fechar ✕</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TÍTULO I -->
+      <div class="sec-card sc-1" onclick="toggleDrawer('d-t1',this)">
+        <div class="sc-num">I</div>
+        <div class="sc-label">O Brasil</div>
+        <div class="sc-chevron">▼</div>
+      </div>
+
+      <!-- TÍTULO II -->
+      <div class="sec-card sc-2" onclick="toggleDrawer('d-t2',this)">
+        <div class="sc-num">II</div>
+        <div class="sc-label">Direitos e Deveres do Cidadão</div>
+        <div class="sc-chevron">▼</div>
+      </div>
+
+      <!-- TÍTULO III -->
+      <div class="sec-card sc-3" onclick="toggleDrawer('d-t3',this)">
+        <div class="sc-num">III</div>
+        <div class="sc-label">Nacionalidade</div>
+        <div class="sc-chevron">▼</div>
+      </div>
+
+      <!-- TÍTULO IV -->
+      <div class="sec-card sc-4" onclick="toggleDrawer('d-t4',this)">
+        <div class="sc-num">IV</div>
+        <div class="sc-label">Organização do Estado</div>
+        <div class="sc-chevron">▼</div>
+      </div>
+
+      <!-- DRAWERS linha 1 — span full -->
+      <div class="sec-drawer" id="d-t1">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#28B5C8">Título I</span><div class="drawer-title">O Brasil — A Nação, seu Patrimônio e sua Constituição</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>O Brasil é definido como a <strong>associação política de todos os cidadãos brasileiros</strong>, formando uma Nação livre e independente regulada pelo Estado de Direito, que não se submete a nenhuma entidade que se oponha à soberania nacional.</p>
+              <p>Estabelece 8 princípios invioláveis do Estado Brasileiro: autoridade nacional, soberania, cidadania, subsidiariedade, autonomia dos entes federados, separação de poderes, livre iniciativa e não taxação das relações de trabalho.</p>
+              <p>Define ainda os componentes históricos da brasilidade (família, independência, solidariedade, trabalho, liberdade, cidadania e justiça) e os símbolos nacionais protegidos.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">8 Princípios Fundamentais (Art. 2º)</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Subsidiariedade:</strong> cidadão, família e comunidade têm precedência sobre o Estado</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Autonomia dos entes federados:</strong> estados definem seus tributos e organização</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Separação de Poderes:</strong> freios e contrapesos reais que impedem tirania</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Livre Iniciativa:</strong> liberdade econômica como geradora de prosperidade</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Não taxação do trabalho:</strong> autônomo ou empregatício, o trabalho não é tributado</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t1')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t2">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#6B8C6B">Título II</span><div class="drawer-title">Direitos e Deveres das Pessoas — 63 garantias individuais</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>O mais extenso dos títulos, com 63 incisos no Art. 7º sozinho. Garante direitos individuais em 9 categorias: <strong>gerais, mobilidade, educação, trabalho, assistência, intimidade, propriedade, associação e transparência</strong>.</p>
+              <p>Inclui a garantia do direito de <strong>possuir e portar armas</strong>, a inviolabilidade do direito de herança sem tributação, a liberdade de expressão irrestrita, o ensino domiciliar como direito da família e a candidatura independente.</p>
+              <p>Na seção de soberania popular: plebiscito, referendo, iniciativa popular, <strong>recall de mandato</strong> e referendo de confirmação. Máximo de 10% do eleitorado para acionar qualquer mecanismo.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Garantias mais inovadoras</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Recall de mandato:</strong> eleitor pode revogar qualquer cargo eleito</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Candidatura independente:</strong> sem filiação partidária — Art. 15</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Direito de herança sem imposto:</strong> transmissão familiar protegida</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Partidos sem dinheiro público:</strong> vedado financiamento estatal — Art. 16</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Habeas corpus amplo:</strong> inclusive contra abuso de poder administrativo</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t2')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t3">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#A06080">Título III</span><div class="drawer-title">Nacionalidade — Quem é brasileiro e o que pode perder essa condição</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Define as condições de aquisição e perda da nacionalidade brasileira. Inova ao prever a <strong>perda de nacionalidade por crimes graves</strong>: terrorismo, crimes hediondos, participação em organizações que favoreçam o totalitarismo ou o globalismo, tráfico, pedofilia, corrupção e crimes de lesa-pátria.</p>
+              <p>O brasileiro pode perder a naturalização durante o <strong>indiciamento por atos contrários aos princípios constitucionais</strong>, o que pode implicar deportação ou extradição. Quem for condenado por crimes políticos ou corrupção perde definitivamente os direitos políticos.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Principais inovações</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Perda por totalitarismo:</strong> quem advogar supressão da soberania nacional perde a cidadania</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Perda por corrupção:</strong> condenados perdem definitivamente direitos políticos</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Suspensão no indiciamento:</strong> naturalização suspensa durante processo grave</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Foro restrito:</strong> lista reduzida de quem tem prerrogativa de foro especial</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t3')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t4">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#3A7068">Título IV</span><div class="drawer-title">Organização do Estado — Federalismo real e competências descentralizadas</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Reorganiza completamente as competências entre União, Estados e Municípios. A União perde grande parte do poder que tem hoje: <strong>trabalho, saúde, educação e previdência passam a ser de competência exclusiva dos Estados</strong> (Art. 32).</p>
+              <p>Os Estados ganham constituições próprias com princípios mínimos obrigatórios: separação de poderes, voto distrital para deputados estaduais, subsidiariedade e autonomia tributária. Cada ente é responsável por seu próprio equilíbrio fiscal — vedado o socorro da União a estados endividados.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Descentralização radical</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Trabalho:</strong> legislação exclusiva dos Estados-membros</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Saúde:</strong> planos assistenciais de competência estadual e municipal</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Educação:</strong> sistema educacional definido por cada Estado</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Equilíbrio fiscal obrigatório:</strong> sem socorro entre entes federados</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Autonomia tributária:</strong> quem arrecada é separado de quem gasta</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t4')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <!-- LINHA 2 -->
+      <div class="sec-card sc-5" onclick="toggleDrawer('d-t5',this)">
+        <div class="sc-num">V</div><div class="sc-label">Organização dos Poderes</div><div class="sc-chevron">▼</div>
+      </div>
+      <div class="sec-card sc-6" onclick="toggleDrawer('d-t6',this)">
+        <div class="sc-num">VI</div><div class="sc-label">Processo Legislativo</div><div class="sc-chevron">▼</div>
+      </div>
+      <div class="sec-card sc-7" onclick="toggleDrawer('d-t7',this)">
+        <div class="sc-num">VII</div><div class="sc-label">Soberania Popular</div><div class="sc-chevron">▼</div>
+      </div>
+      <div class="sec-card sc-8" onclick="toggleDrawer('d-t8',this)">
+        <div class="sc-num">VIII</div><div class="sc-label">Tributação</div><div class="sc-chevron">▼</div>
+      </div>
+      <div class="sec-card sc-9" onclick="toggleDrawer('d-t9',this)">
+        <div class="sc-num">IX</div><div class="sc-label">Orçamento e Finanças</div><div class="sc-chevron">▼</div>
+      </div>
+      <div class="sec-card sc-10" onclick="toggleDrawer('d-t10',this)">
+        <div class="sc-num">X</div><div class="sc-label">Disposições Finais</div><div class="sc-chevron">▼</div>
+      </div>
+
+      <!-- DRAWERS linha 2 -->
+      <div class="sec-drawer" id="d-t5">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#7A6040">Título V</span><div class="drawer-title">Organização dos Poderes — Chefe de Estado separado do Chefe de Governo</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>A maior ruptura com a Constituição de 1988: <strong>o Presidente da República é substituído por dois agentes distintos</strong>. O Chefe de Estado representa a nação de forma simbólica e atemporal; o Chefe de Governo (primeiro-ministro) governa com base na maioria parlamentar.</p>
+              <p>O Chefe de Governo pode ser substituído se perder maioria na Câmara, sem precisar esperar eleições. O Chefe de Estado tem mandato mais longo e funciona como árbitro institucional — pode dissolver a Câmara em caso de impasse e convocar novas eleições.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">A grande inovação institucional</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Chefe de Estado:</strong> símbolo da nação, árbitro, sem poder de governo</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Chefe de Governo:</strong> primeiro-ministro eleito pela maioria parlamentar</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Corte Constitucional pura:</strong> STF substituído por tribunal sem função política</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Voto distrital:</strong> deputados eleitos por distrito, não por lista</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Senado revisor:</strong> câmara alta apenas revisa — não inicia legislação</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t5')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t6">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#A04830">Título VI</span><div class="drawer-title">Processo Legislativo — Câmara controla o orçamento, Senado revisa</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Reorganiza o processo de criação de leis para separar quem arrecada tributos (Chefe de Estado via Receita) de quem controla os gastos (<strong>Câmara Federal controla o orçamento</strong>). O Chefe de Governo propõe e executa — mas não controla o dinheiro sozinho.</p>
+              <p>O Senado funciona como câmara revisora das propostas da Câmara e ratifica leis de competência exclusiva federal (relações exteriores, defesa, finanças). Sancionadas pelo Chefe de Estado ou referendadas popularmente.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Separação do poder fiscal</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Câmara controla o orçamento:</strong> quem arrecada não é quem gasta</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Senado revisor:</strong> não inicia legislação, apenas revisa e ratifica</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Referendo popular:</strong> alterações constitucionais exigem consulta ao povo</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Proibição de "pautas-bomba":</strong> restrições a requerimentos de urgência</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t6')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t7">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#CC8840">Título VII</span><div class="drawer-title">Soberania Popular — Os mecanismos que a CF/1988 prometeu e nunca entregou</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Regulamenta completamente o que a Constituição de 1988 deixou como letra morta. A soberania popular vai além do voto — inclui mecanismos <strong>de intervenção direta do cidadão sobre governantes a qualquer momento</strong>.</p>
+              <p>O recall de mandato permite revogar qualquer cargo eleito ou nomeado com apenas 10% do eleitorado subscritor — sem necessidade de processo criminal, bastando a perda de confiança popular. A iniciativa popular vincula o legislativo a votar qualquer proposta com abaixo-assinado qualificado.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Os 5 mecanismos regulamentados</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Plebiscito:</strong> consulta popular antes de decisão governamental</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Referendo:</strong> ratificação popular de decisão já tomada</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Iniciativa popular:</strong> proposta de lei por abaixo-assinado de 10% do eleitorado</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Recall de mandato:</strong> revogação de qualquer cargo eleito ou nomeado</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Referendo de confirmação:</strong> qualquer alteração constitucional vai ao povo</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t7')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t8">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#5A5A90">Título VIII</span><div class="drawer-title">Tributação — Sales Tax no lugar do IVA centralizador</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Propõe a substituição de todos os tributos federais, estaduais e municipais por um <strong>imposto único sobre consumo (Sales Tax)</strong>, administrado pelos próprios estados. Elimina o efeito cascata, descentraliza a arrecadação e impede que Brasília controle o fluxo de recursos.</p>
+              <p>Proíbe explicitamente a tributação das relações de trabalho, imposto de renda, imposto sobre herança e tributação de dividendos. O orçamento da União é restrito às suas competências exclusivas — relações exteriores, defesa, infraestrutura nacional.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">O que a Libertadora proíbe</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Imposto de Renda:</strong> vedado — o trabalho não pode ser tributado</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Imposto sobre herança:</strong> transmissão familiar protegida constitucionalmente</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Tributação de dividendos:</strong> capital já tributado não pode ser taxado novamente</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>IVA centralizador:</strong> substituído por Sales Tax estadual</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Tributação de relações de trabalho:</strong> autônomo ou CLT, vedado</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t8')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t9">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#507050">Título IX</span><div class="drawer-title">Orçamento e Finanças Públicas — Equilíbrio fiscal como princípio constitucional</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Cada ente federado é responsável por suas próprias receitas e despesas. <strong>Dívidas de um estado não podem ser assumidas pela União ou por outros estados</strong> — princípio do equilíbrio fiscal com responsabilização do gestor.</p>
+              <p>O orçamento é apresentado anualmente pelas casas legislativas. Relatórios bimestrais obrigatórios. As "Contas de Estado" (defesa, segurança, justiça, infraestrutura nacional) são permanentes e só se alteram com aprovação conjunta do Chefe de Estado e Chefe de Governo.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Princípios fiscais</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Equilíbrio fiscal obrigatório:</strong> gestor responsabilizado pelo desequilíbrio</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Vedação de socorro entre entes:</strong> cada estado sustenta seu orçamento</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Contas de Estado permanentes:</strong> defesa e segurança blindadas de cortes políticos</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Transparência bimestral:</strong> execução orçamentária publicada a cada 2 meses</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t9')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+      <div class="sec-drawer" id="d-t10">
+        <div class="drawer-inner">
+          <div class="drawer-header"><span class="drawer-badge" style="background:#4A3060">Título X</span><div class="drawer-title">Disposições Finais — Transição, validade e emendas constitucionais</div></div>
+          <div class="drawer-body">
+            <div class="drawer-text">
+              <p>Define as regras de transição para a nova ordem constitucional, o processo de emendas e as disposições transitórias. Qualquer alteração ao texto constitucional exige <strong>referendo popular obrigatório</strong> — garantindo que nenhuma mudança seja feita apenas por representantes.</p>
+              <p>Estabelece o cronograma de implementação gradual das reformas institucionais, em especial a separação Chefe de Estado / Chefe de Governo e a reorganização tributária com Sales Tax.</p>
+            </div>
+            <div class="drawer-highlights">
+              <div class="dh-label">Mecanismos de proteção</div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Referendo para emendas:</strong> o povo valida qualquer alteração constitucional</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Transição gradual:</strong> prazo definido para implementação das reformas</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Cláusulas pétreas ampliadas:</strong> direitos individuais fundamentais não podem ser reduzidos</div></div>
+              <div class="dh-item"><div class="dh-dot"></div><div class="dh-text"><strong>Direito à íntegra:</strong> todo cidadão tem direito a conhecer e guardar uma cópia da Constituição</div></div>
+            </div>
+          </div>
+          <div class="drawer-footer"><button class="drawer-close" onclick="closeDrawerById('d-t10')">Fechar ✕</button></div>
+        </div>
+      </div>
+
+    </div><!-- /secoes-grid -->
+  </div>
+</section>
+
+<!-- ══ ENTENDA ══ -->
+<section class="section entenda-bg" id="entenda">
+  <div class="si">
+    <div class="entenda-grid">
+      <div>
+        <div class="ent-eyebrow">Por que uma nova Constituição?</div>
+        <div class="sep" style="background:linear-gradient(90deg,var(--amarelo),rgba(255,255,255,.3))"></div>
+        <div class="ent-title">Entenda<br><em>o Projeto</em></div>
+        <p class="ent-sub">A Libertadora nasceu do desejo de abandonar um modelo de Estado Social que centraliza poder, sufoca a liberdade e impede a prosperidade.</p>
+        <div class="ent-quote">
+          As constituições demarcam a última etapa de transição de uma sociedade orgânica para uma sociedade institucionalizada. Pensadores como Thomas Jefferson e Oswald Spengler inferem que o distanciamento entre o cidadão e quem o governa é coroado por leis escritas e por uma constituição.
+          <cite>— Fundamento filosófico de A Libertadora</cite>
+        </div>
+        <p class="ent-body">O Brasil está mais uma vez num momento em que sua constituição de Estado Social <strong>deixou de ser relevante à população</strong> e é usada para tirania de governantes e burocratas. A Libertadora ataca diretamente:</p>
+        <p class="ent-body">A <strong>concentração do poder do Executivo</strong>, o <strong>centralismo de Brasília</strong> e a <strong>falta de mecanismos de soberania popular</strong> — para darmos um grande salto na organização de nosso Estado. Um país livre desde sua constituição.</p>
+      </div>
+      <div>
+        <div class="ent-cta-box" style="margin-bottom:20px">
+          <div class="ent-cta-label">▶ Assista à apresentação oficial</div>
+          <p class="ent-cta-desc">O coordenador Luiz Philippe de Orleans e Bragança explica os fundamentos filosóficos e políticos da proposta — por que o Brasil precisa de uma nova Constituição e o que A Libertadora propõe de diferente.</p>
+          <a href="https://youtu.be/WCMDxcb1Yag" target="_blank" rel="noopener" class="btn-assistir">
+            ▶ Assistir no YouTube
+          </a>
+        </div>
+        <div class="ent-pillars">
+          <div class="ent-pillar">
+            <div class="ep-n">Problema 1</div>
+            <div class="ep-t">Poder concentrado no Executivo</div>
+            <div class="ep-d">Presidencialismo puro une Chefe de Estado e Chefe de Governo na mesma pessoa</div>
+          </div>
+          <div class="ent-pillar">
+            <div class="ep-n">Problema 2</div>
+            <div class="ep-t">Centralismo de Brasília</div>
+            <div class="ep-d">União legisla sobre trabalho, saúde, educação e previdência — matérias locais</div>
+          </div>
+          <div class="ent-pillar">
+            <div class="ep-n">Problema 3</div>
+            <div class="ep-t">Sem mecanismos populares</div>
+            <div class="ep-d">CF/1988 prometeu recall e referendo — nenhum foi regulamentado em 35 anos</div>
+          </div>
+          <div class="ent-pillar">
+            <div class="ep-n">A solução</div>
+            <div class="ep-t">Mais simples. Mais segura.</div>
+            <div class="ep-d">Constituição menor, mais objetiva, com freios reais e soberania popular efetiva</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HISTÓRIA ══ -->
+<section class="section historia-bg" id="historia">
+  <div class="si">
+    <div class="eyebrow">Contexto histórico</div>
+    <div class="sep"></div>
+    <div class="stitle">Constituições <em>Anteriores</em></div>
+    <p class="ssub">O Brasil já teve sete constituições. Cada uma marcou uma era — e cada uma revelou como o poder e o povo se relacionam. Conheça a história para entender o que vem a seguir.</p>
+    <div class="historia-grid">
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1824/" target="_blank" class="hist-card">
+        <div class="hist-year">1824</div>
+        <div class="hist-book hb-1824">Const.<br>Imperial</div>
+        <div class="hist-label">Constituição do Império</div>
+        <span class="hist-badge" style="background:#2D5016;color:#fff">Monarquia</span>
+      </a>
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1891/" target="_blank" class="hist-card">
+        <div class="hist-year">1891</div>
+        <div class="hist-book hb-1891">1ª<br>República</div>
+        <div class="hist-label">Constituição Republicana</div>
+        <span class="hist-badge" style="background:#1A3A0A;color:#fff">República</span>
+      </a>
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1934/" target="_blank" class="hist-card">
+        <div class="hist-year">1934</div>
+        <div class="hist-book hb-1934">Era<br>Vargas</div>
+        <div class="hist-label">Estado Social I</div>
+        <span class="hist-badge" style="background:#3A3A3A;color:#fff">Trabalhista</span>
+      </a>
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1937/" target="_blank" class="hist-card">
+        <div class="hist-year">1937</div>
+        <div class="hist-book hb-1937">A<br>Polaca</div>
+        <div class="hist-label">Estado Novo</div>
+        <span class="hist-badge" style="background:#7B0000;color:#fff">Ditadura</span>
+      </a>
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1946/" target="_blank" class="hist-card">
+        <div class="hist-year">1946</div>
+        <div class="hist-book hb-1946">Redemoc.<br>1946</div>
+        <div class="hist-label">Redemocratização</div>
+        <span class="hist-badge" style="background:#2A4A2A;color:#fff">Liberal</span>
+      </a>
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1967/" target="_blank" class="hist-card">
+        <div class="hist-year">1967</div>
+        <div class="hist-book hb-1967">Regime<br>Militar</div>
+        <div class="hist-label">Regime Militar</div>
+        <span class="hist-badge" style="background:#5A3A00;color:#fff">Militar</span>
+      </a>
+      <a href="https://constituicaolibertadora.com.br/historia/constituicao-1988/" target="_blank" class="hist-card">
+        <div class="hist-year">1988</div>
+        <div class="hist-book hb-1988">Const.<br>Cidadã</div>
+        <div class="hist-label">Constituição Cidadã</div>
+        <span class="hist-badge" style="background:var(--azul2);color:#fff">Vigente</span>
+      </a>
+    </div>
+    <div class="timeline-bar">
+      <div class="tl-labels">
+        <span class="tl-lbl">1824</span><span class="tl-lbl">1891</span><span class="tl-lbl">1934</span>
+        <span class="tl-lbl">1937</span><span class="tl-lbl">1946</span><span class="tl-lbl">1967</span>
+        <span class="tl-lbl">1988</span><span class="tl-lbl now">A Libertadora →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ AUTORES ══ -->
+<section class="section autores-bg" id="autores">
+  <div class="si">
+    <div class="eyebrow">Quem escreveu</div>
+    <div class="sep"></div>
+    <div class="stitle">Autores e <em>Co-Autores</em></div>
+    <p class="ssub">Juristas, cientistas políticos e internacionalistas reunidos por um objetivo: uma constituição que sirva ao povo brasileiro.</p>
+    <div class="autores-grid">
+      <div class="autor-card" style="border-color:var(--amarelo);background:var(--gold-pale)">
+        <div class="autor-av" style="background:var(--azul);border-color:var(--azul)">👑</div>
+        <div>
+          <div class="autor-role" style="color:var(--azul)">Coordenador</div>
+          <div class="autor-nome">Luiz Philippe de Orleans e Bragança</div>
+          <span class="autor-area" style="background:var(--azul);color:#fff;border-color:var(--azul)">Cientista Político</span>
+          <div class="autor-desc">Mestre em Ciências Políticas, escritor, ativista e eleito Deputado Federal por São Paulo em 2014, reeleito em 2022.</div>
+        </div>
+      </div>
+      <div class="autor-card">
+        <div class="autor-av" style="background:#e8f4f8">🌐</div>
+        <div>
+          <div class="autor-role">Organizadora</div>
+          <div class="autor-nome">Renata Tavares</div>
+          <span class="autor-area">Internacionalista</span>
+          <div class="autor-desc">Mestre em Relações Internacionais, professora universitária de Direito Internacional Público e Privado, Direito Constitucional e Assessora Legislativa.</div>
+        </div>
+      </div>
+      <div class="autor-card">
+        <div class="autor-av" style="background:#e8f0e8">⚖️</div>
+        <div>
+          <div class="autor-role">Coautor</div>
+          <div class="autor-nome">Joanisval Gonçalves</div>
+          <span class="autor-area">Jurista</span>
+          <div class="autor-desc">Consultor Legislativo do Senado Federal, advogado e professor, Doutor em Relações Internacionais, com mais de 20 anos no serviço público.</div>
+        </div>
+      </div>
+      <div class="autor-card">
+        <div class="autor-av" style="background:#f0f0f8">🏛️</div>
+        <div>
+          <div class="autor-role">Coautor</div>
+          <div class="autor-nome">Mário Jorge</div>
+          <span class="autor-area">Jurista</span>
+          <div class="autor-desc">Juiz de Direito, professor universitário e da Escola da Magistratura do Distrito Federal, especialista em Direito Público.</div>
+        </div>
+      </div>
+      <div class="autor-card">
+        <div class="autor-av" style="background:#f8f0e8">💼</div>
+        <div>
+          <div class="autor-role">Coautor</div>
+          <div class="autor-nome">Wellington Martins</div>
+          <span class="autor-area">Empresário</span>
+          <div class="autor-desc">Advogado, escritor, ativista, empresário, livre pensador, autodidata nas áreas da psicologia e da transcendência humana.</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px">
+      <a href="https://constituicaolibertadora.com.br/autores/" target="_blank" style="color:var(--azul);border:1.5px solid var(--azul);display:inline-block;font-size:.82rem;font-weight:700;padding:10px 24px;border-radius:6px;text-decoration:none;transition:all .15s" onmouseover="this.style.background='#f0f6ff'" onmouseout="this.style.background='transparent'">Ver no site oficial →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ATIVISMO ══ -->
+<section class="section ativismo-bg" id="ativismo">
+  <div class="si">
+    <div class="ativ-grid">
+      <div>
+        <div class="ativ-eyebrow">Chamado ao Ativismo</div>
+        <div class="sep" style="background:linear-gradient(90deg,var(--amarelo),rgba(255,255,255,.3))"></div>
+        <div class="ativ-title">A ação efetiva<br><em>também é sua</em></div>
+        <p class="ativ-text">A construção de uma Nação depende exclusivamente de seus cidadãos. O País nada mais será do que um reflexo da mentalidade de seus integrantes, seus ideais, de como se organizam e de qual grau de liberdade permeia as interações individuais e coletivas.</p>
+        <p class="ativ-text">É de nossa responsabilidade fundamental que, no momento de consenso nacional, possamos por intermédio de um referendo <strong>impor perante ao Poder Político vigente a vontade soberana da sociedade</strong> — já amadurecida e muito bem discutida.</p>
+        <p class="ativ-text">Isto não pode estar exclusivamente a cargo de um grupo de eleitos que, necessariamente influenciados por interesses inatos do meio político, construirão uma ideia deturpada da nossa sociedade.</p>
+        <a href="https://constituicaolibertadora.com.br/ativismo/" target="_blank" class="ativ-cta">🤝 Participar do movimento</a>
+      </div>
+      <div class="ativ-steps">
+        <div style="font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:8px">Como participar</div>
+        <div class="as-step">
+          <div class="as-n">1</div>
+          <div class="as-t"><strong>Leia a Íntegra</strong> — Conheça a proposta completa. Você não pode defender o que não conhece.</div>
+        </div>
+        <div class="as-step">
+          <div class="as-n">2</div>
+          <div class="as-t"><strong>Debata em sua comunidade</strong> — Reúna amigos, família e colegas. Discuta os princípios, os porquês e as consequências.</div>
+        </div>
+        <div class="as-step">
+          <div class="as-n">3</div>
+          <div class="as-t"><strong>Crie grupos de debate</strong> — Organize células locais. O movimento cresce de baixo para cima, da sociedade para o Congresso.</div>
+        </div>
+        <div class="as-step">
+          <div class="as-n">4</div>
+          <div class="as-t"><strong>Pressione seus representantes</strong> — Cobre deputados e senadores. A vontade popular organizada é a única força que move o Poder Político.</div>
+        </div>
+        <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:16px;text-align:center">
+          <div style="font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amarelo);margin-bottom:6px">Grupos de Debate no WhatsApp</div>
+          <div style="font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.6;margin-bottom:12px">Junte-se aos grupos de discussão pelo Brasil. <strong style="color:#fff">Fórum nacional de debate em breve.</strong></div>
+          <a href="https://constituicaolibertadora.com.br/ativismo/" target="_blank" style="display:inline-block;background:var(--verde);color:#0a3d1a;font-size:.78rem;font-weight:900;padding:8px 20px;border-radius:5px;text-decoration:none;letter-spacing:.04em">Entrar nos grupos →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div style="max-width:700px;margin:0 auto">
+    <p style="margin-bottom:8px"><strong>A Libertadora</strong> — Proposta de Constituição do Brasil · <a href="https://constituicaolibertadora.com.br" target="_blank">constituicaolibertadora.com.br</a></p>
+    <p>Gabinete <strong>Luiz Philippe de Orleans e Bragança</strong> — Deputado Federal · São Paulo · <a href="libertadora.html">Ler a Íntegra →</a></p>
+    <p style="margin-top:8px;font-size:.7rem;color:rgba(255,255,255,.3)">Esta obra é protegida por direitos autorais. É autorizada a reprodução, desde que citada a fonte.</p>
+  </div>
+</footer>
+
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ── DRAWER TOGGLE ──
+let openDrawer = null;
+let openCard = null;
+
+function toggleDrawer(id, card) {
+  const drawer = document.getElementById(id);
+  
+  // Fechar o que está aberto
+  if (openDrawer && openDrawer !== drawer) {
+    openDrawer.classList.remove('active');
+    if (openCard) openCard.classList.remove('open');
+  }
+
+  if (drawer.classList.contains('active')) {
+    // Fechar este
+    drawer.classList.remove('active');
+    card.classList.remove('open');
+    openDrawer = null;
+    openCard = null;
+  } else {
+    // Abrir este — inserir após o card na grid
+    const grid = document.getElementById('secoesGrid');
+    // Move drawer to after the card's row
+    const allCards = [...grid.querySelectorAll('.sec-card')];
+    const allDrawers = [...grid.querySelectorAll('.sec-drawer')];
+    
+    // Find the row of the clicked card
+    // We'll just append drawer right after the card in DOM order (already correct)
+    drawer.classList.add('active');
+    card.classList.add('open');
+    openDrawer = drawer;
+    openCard = card;
+    
+    // Scroll to drawer
+    setTimeout(() => {
+      drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 50);
+  }
+}
+
+function closeDrawerById(id) {
+  const drawer = document.getElementById(id);
+  drawer.classList.remove('active');
+  if (openCard) openCard.classList.remove('open');
+  openDrawer = null;
+  openCard = null;
+}
+
+function closeDrawer(id, card) {
+  closeDrawerById(id);
+}
+
+// ── BACK TO TOP ──
+window.addEventListener('scroll', () => {
+  document.getElementById('btt').classList.toggle('visible', window.scrollY > 400);
+  // Active nav
+  const secs = ['secoes','entenda','historia','autores','ativismo'];
+  let active = '';
+  secs.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && el.getBoundingClientRect().top < 200) active = id;
+  });
+  document.querySelectorAll('.hnav a').forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + active);
+  });
+});
+
+// ── SMOOTH SCROLL ──
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+</script>
+</body>
+</html>
